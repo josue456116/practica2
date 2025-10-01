@@ -2,8 +2,8 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8" />
-    <title>CRUD de Personas - Profesional Claro</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <title>CRUD de Personas - Profesional Oscuro V2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet" />
     <style>
         /* Reset */
         *, *::before, *::after {
@@ -12,32 +12,34 @@
         html, body {
             height: 100%;
             margin: 0;
-            font-family: 'Poppins', sans-serif;
-            background-color: #f9fafb;
-            color: #333;
+            font-family: 'Nunito', sans-serif;
+            background-color: #121212;
+            color: #e1e1e1;
             display: flex;
             flex-direction: column;
             min-height: 100vh;
         }
         header {
-            background-color: #ffffff;
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
             padding: 2.5rem 1.5rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
             text-align: center;
-            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+            border-bottom: 1px solid #2c5364;
+            color: #f0f0f0;
         }
         header h1 {
             margin: 0;
-            font-weight: 600;
+            font-weight: 700;
             font-size: 2.8rem;
-            color: #1a202c;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.06em;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.7);
         }
         header p {
-            margin-top: 0.5rem;
+            margin-top: 0.6rem;
             font-weight: 400;
             font-size: 1.15rem;
-            color: #718096;
+            color: #cfd8dc;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.5);
         }
         main {
             flex: 1;
@@ -45,55 +47,57 @@
             justify-content: center;
             align-items: center;
             padding: 4rem 1rem;
-            gap: 2.5rem;
-            max-width: 720px;
+            gap: 3rem;
+            max-width: 700px;
             margin: 0 auto;
             flex-wrap: wrap;
         }
         a.button {
-            background-color: #63b3ed; /* azul pastel */
-            color: #fff;
+            background-color: #37474f;
+            color: #eceff1;
             text-decoration: none;
-            padding: 1.3rem 3.2rem;
-            border-radius: 12px;
-            font-weight: 600;
+            padding: 1.4rem 3.2rem;
+            border-radius: 14px;
+            font-weight: 700;
             font-size: 1.25rem;
-            box-shadow: 0 6px 15px rgba(99, 179, 237, 0.4);
+            box-shadow: 0 6px 18px rgba(55, 71, 79, 0.6);
             display: inline-flex;
             align-items: center;
-            gap: 1.1rem;
-            transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+            gap: 1.2rem;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
             user-select: none;
             border: 2px solid transparent;
+            cursor: pointer;
         }
         a.button svg {
             width: 26px;
             height: 26px;
-            fill: #fff;
+            fill: #eceff1;
             flex-shrink: 0;
             transition: transform 0.3s ease;
         }
         a.button:hover,
         a.button:focus {
-            background-color: #4299e1;
-            box-shadow: 0 10px 25px rgba(66, 153, 225, 0.5);
-            transform: translateY(-4px);
+            background-color: #546e7a;
+            box-shadow: 0 10px 28px rgba(84, 110, 122, 0.8);
+            transform: translateY(-5px);
             outline: none;
-            border-color: #3182ce;
+            border-color: #90a4ae;
+            color: #f0f4f8;
         }
         a.button:hover svg,
         a.button:focus svg {
-            transform: scale(1.2);
-            fill: #e0e7ff;
+            transform: scale(1.3);
+            fill: #f0f4f8;
         }
         footer {
-            background-color: #ffffff;
-            color: #a0aec0;
+            background-color: #1c262b;
+            color: #78909c;
             text-align: center;
             padding: 1.5rem 1rem;
             font-weight: 400;
             font-size: 1rem;
-            border-top: 1px solid #e2e8f0;
+            border-top: 1px solid #2c5364;
             user-select: none;
         }
         @media (max-width: 600px) {
@@ -107,7 +111,7 @@
                 width: 100%;
                 justify-content: center;
                 font-size: 1.15rem;
-                padding: 1.2rem 2.5rem;
+                padding: 1.3rem 2.5rem;
             }
             a.button svg {
                 width: 22px;
