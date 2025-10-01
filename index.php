@@ -2,8 +2,8 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8" />
-    <title>CRUD de Personas - Profesional Oscuro</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+    <title>CRUD de Personas - Profesional Claro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
     <style>
         /* Reset */
         *, *::before, *::after {
@@ -12,32 +12,32 @@
         html, body {
             height: 100%;
             margin: 0;
-            font-family: 'Montserrat', sans-serif;
-            background-color: #121212;
-            color: #e0e0e0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9fafb;
+            color: #333;
             display: flex;
             flex-direction: column;
             min-height: 100vh;
         }
         header {
-            background-color: #1f1f1f;
-            padding: 2rem 1.5rem;
+            background-color: #ffffff;
+            padding: 2.5rem 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
             text-align: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.7);
-            border-bottom: 1px solid #333;
+            border-bottom: 1px solid #e2e8f0;
         }
         header h1 {
             margin: 0;
             font-weight: 600;
-            font-size: 2.6rem;
-            letter-spacing: 0.05em;
-            color: #f5f5f5;
+            font-size: 2.8rem;
+            color: #1a202c;
+            letter-spacing: 0.04em;
         }
         header p {
             margin-top: 0.5rem;
             font-weight: 400;
-            font-size: 1.1rem;
-            color: #bbb;
+            font-size: 1.15rem;
+            color: #718096;
         }
         main {
             flex: 1;
@@ -46,55 +46,54 @@
             align-items: center;
             padding: 4rem 1rem;
             gap: 2.5rem;
-            max-width: 680px;
+            max-width: 720px;
             margin: 0 auto;
             flex-wrap: wrap;
         }
         a.button {
-            background-color: #2a2a2a;
-            color: #f0f0f0;
+            background-color: #63b3ed; /* azul pastel */
+            color: #fff;
             text-decoration: none;
-            padding: 1.3rem 3rem;
-            border-radius: 10px;
+            padding: 1.3rem 3.2rem;
+            border-radius: 12px;
             font-weight: 600;
-            font-size: 1.2rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+            font-size: 1.25rem;
+            box-shadow: 0 6px 15px rgba(99, 179, 237, 0.4);
             display: inline-flex;
             align-items: center;
-            gap: 1rem;
+            gap: 1.1rem;
             transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
             user-select: none;
             border: 2px solid transparent;
         }
         a.button svg {
-            width: 24px;
-            height: 24px;
-            fill: #f0f0f0;
+            width: 26px;
+            height: 26px;
+            fill: #fff;
             flex-shrink: 0;
             transition: transform 0.3s ease;
         }
         a.button:hover,
         a.button:focus {
-            background-color: #3d5afe;
-            box-shadow: 0 8px 20px rgba(61, 90, 254, 0.7);
+            background-color: #4299e1;
+            box-shadow: 0 10px 25px rgba(66, 153, 225, 0.5);
             transform: translateY(-4px);
             outline: none;
-            border-color: #304ffe;
-            color: #fff;
+            border-color: #3182ce;
         }
         a.button:hover svg,
         a.button:focus svg {
             transform: scale(1.2);
-            fill: #fff;
+            fill: #e0e7ff;
         }
         footer {
-            background-color: #1f1f1f;
-            color: #888;
+            background-color: #ffffff;
+            color: #a0aec0;
             text-align: center;
-            padding: 1.2rem 1rem;
+            padding: 1.5rem 1rem;
             font-weight: 400;
-            font-size: 0.95rem;
-            border-top: 1px solid #333;
+            font-size: 1rem;
+            border-top: 1px solid #e2e8f0;
             user-select: none;
         }
         @media (max-width: 600px) {
@@ -102,17 +101,17 @@
                 flex-direction: column;
                 max-width: 90%;
                 padding: 3rem 1rem;
-                gap: 1.8rem;
+                gap: 2rem;
             }
             a.button {
                 width: 100%;
                 justify-content: center;
-                font-size: 1.1rem;
-                padding: 1.2rem 2rem;
+                font-size: 1.15rem;
+                padding: 1.2rem 2.5rem;
             }
             a.button svg {
-                width: 20px;
-                height: 20px;
+                width: 22px;
+                height: 22px;
             }
         }
     </style>
